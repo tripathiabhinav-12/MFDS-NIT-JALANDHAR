@@ -1,0 +1,20 @@
+BEGIN
+
+INPUT training dataset X and labels Y
+INPUT value of K
+INPUT new data point P
+
+FOR each data point Xi in X
+    Calculate distance D[i] between P and Xi
+END FOR
+
+Sort distances in ascending order
+
+Select K nearest neighbours
+
+Count the frequency of each class
+Assign the most frequent class to P
+
+OUTPUT predicted class
+
+END
